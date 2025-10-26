@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+twilio
+google-generativeai
+pypdf
+requests
+python-multipart
+python-dotenv
